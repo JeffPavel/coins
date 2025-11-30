@@ -1,0 +1,108 @@
+.confirmation-dialog-overlay {
+          position: fixed; /* Position relative to the viewport */
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent black */
+          
+          /* Use Flexbox to center the dialog */
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          
+          /* CRITICAL: Set a high z-index */
+          z-index: 1000; 
+        }
+
+        /* 2. The Dialog Box */
+        .confirmation-dialog {
+          background: white;
+          padding: 25px;
+          border-radius: 8px;
+          box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+          text-align: center;
+          width: 90%;
+          max-width: 400px; /* Prevent it from being too wide on large screens */
+          
+          /* Set its own z-index if needed, but it inherits the overlay's stacking context */
+          /* z-index: 1001; */
+        }
+        
+        .dialog-buttons {
+          margin-top: 20px;
+          display: flex;
+          gap: 15px;
+          justify-content: center;
+        }
+
+        .dialog-buttons button {
+          padding: 10px 20px;
+          border: none;
+          border-radius: 5px;
+          cursor: pointer;
+          font-weight: bold;
+          transition: background-color 0.2s ease;
+        }
+
+        .btn-confirm {
+          background-color: #28a745;
+          color: white;
+        }
+        .btn-confirm:hover {
+          background-color: #218838;
+        }
+
+        .btn-cancel {
+          background-color: #6c757d;
+          color: white;
+        }
+        .btn-cancel:hover {
+          background-color: #5a6268;
+        }
+
+.ag-theme-alpine .ag-cell-inline-editing {
+  background-color: aqua !important;
+  border-width: 1px !important;
+  border-style: dashed !important;
+  border-color: red !important;
+  
+  /* This prevents the default blue/black outline browsers add to focused elements */
+  outline: none !important; 
+}
+.ag-theme-alpine .ag-header {
+	font-size: 1.1em;
+	display: flex;
+  	justify-content: center; /* align horizontal */
+ 	 align-items: center;
+ 	background-color: rgb(150, 255, 255);
+ 	border: 1px grey solid;
+}
+.ag-theme-alpine .ag-header-cell {
+	border-right: 1px grey solid;
+}
+
+.ag-theme-alpine .ag-header .ag-header-cell-label {
+	display: flex;
+	justify-content: center;
+}
+
+.ag-theme-alpine .ag-row .ag-cell {
+  display: flex;
+  justify-content: center; /* align horizontal */
+  align-items: center;
+}
+/*
+  This rule ensures that the <input> inside your custom editor
+  is transparent, so the background color above is visible.
+*/
+.ag-theme-alpine .ag-cell-inline-editing input {
+  background-color: transparent !important;
+}
+
+.blank-cell { 
+	width: '100%';
+	height: '100%'; 
+	border: 'none'; 
+	padding: '0 5px'; 
+}

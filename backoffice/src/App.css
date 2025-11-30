@@ -1,0 +1,188 @@
+.tab-buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.tab-buttons button {
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  background-color: #f1f1f1;
+  border-bottom: 2px solid transparent;
+}
+
+.tab-buttons button.active {
+  border-bottom: 2px solid #007bff;
+  background-color: #efe;
+}
+
+.cats {
+	margin: 5px;
+	padding: 5px;
+	height: 800px;
+	font: .8em;
+	width: 80%;
+	align-items: center;
+}
+
+.add {
+	background-color: #EEEEEE;
+	width: 60%;
+	margin: 0 auto;
+}
+
+.inventory0 {
+	background-color: #CCCCCC;
+	font: 20px;
+	font-weight: bold;
+}
+
+.inventory1 {
+	background-color: #DDDDDD;
+	font: 18px;
+}
+
+.inventory2 {
+	background-color: #EEEEEE;
+	font: 16px;
+}
+
+.inventory_table_header {
+	background-color: #222222;
+	color: #BBBBBB;
+	font-size: 14px;
+}
+
+.item {
+	font-size: 12px;
+	font-weight: bold;	
+}
+
+.orders {
+	margin: auto;
+	width: 80%;
+}
+
+.Toastify__toast-container {
+  z-index: 9999 !important;
+}
+.toggle {
+	cursor: pointer;
+}
+
+.orderId {
+	font-weight: bold;
+	font-size: .8em;
+	margin-right: 4px;
+}
+
+.orderId, .itemName {
+	font-weight: bold;
+	font-size: .8em;
+	margin-right: 4px;
+}
+
+.auc {
+	font-weight: bold;
+	font-size: .8em;
+	margin-right: 4px;
+}
+.nonUs {
+	background-color: #ddddff;
+	margin-right: 4px;
+}
+.us {
+	background-color: #ffdeff;
+	margin-right: 4px;
+}
+
+.runningOut {
+	color: #DD2222;	
+}
+.ebayId {
+	font-weight: bold;
+	font-size: .7em;
+	color: #339922;	
+}
+.pDate {
+	font-size: .6em;
+	margin-right: 4px;
+}
+.total {
+	color: #DD2222;
+	font-size: 0.9em;
+	font-weight: bold;
+	margin-right: 4px;
+}
+.needsshipping, .itemQuantity{
+	font-size: 1.2em;
+	color: red;
+	margin-right: 4px;
+}
+.shipped{
+	font-size: 1.0em;
+	color: green;
+	margin-right: 4px;
+}
+.costComp {
+	font-size: 0.8em;
+	margin-right: 4px;
+}
+
+.bordergray {
+	border: 1px gray solid;
+}
+
+.marginright {
+	margin-right: 4px;
+}
+.strikethrough {
+  text-decoration: line-through;
+}
+ul {
+    list-style-type: none; /* Remove bullets */
+    padding: 0; /* Remove padding */
+    margin: 0; /* Remove margins */
+    text-align: left;
+    cursor: hand;
+}
+
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

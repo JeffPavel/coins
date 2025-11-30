@@ -1,0 +1,8 @@
+.set-filter-root { padding:8px; width:260px; box-sizing:border-box; background:#fff; }
+.set-filter-search input { width:100%; padding:6px; margin-bottom:6px; }
+.set-filter-controls { margin-bottom:6px; font-size:13px; }
+.set-filter-list { max-height:260px; overflow:auto; border:1px solid #eee; padding:6px; background:#fff; }
+.set-filter-item { display:flex; gap:8px; align-items:center; padding:4px 0; justify-content:space-between; }
+.set-filter-text { flex:1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.count { color:#666; margin-left:8px; }
+.no-values { color:#888; font-style:italic; padding:6px; }
